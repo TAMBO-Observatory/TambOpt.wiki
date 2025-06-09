@@ -21,6 +21,10 @@ Surrogate gives the map to a flat surface, and then we have a mapping to the irr
 
 Retrain model for air density, magnetic field of the Earth, etc.
 
+Tilt $\theta_{relative}$ to be considered as parameter, whereas the angle of the tau is not (1km over a valley, density of air constant, etc): $S_\mu(.E>E_{thresh}, \theta_{relative}, Delta x, Delta y, Delta t )$
+
+Each point gives you Delta t, find magnitude at each point, minimize to get plane of minimum time deviation. We project onto it, and that should minimize the effect off this approximate treatment.
+
 Tasks:
 
 - $S_\mu, $S_e$ (paper)
