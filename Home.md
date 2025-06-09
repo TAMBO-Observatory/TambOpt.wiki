@@ -20,8 +20,8 @@ Need a trigger condition (N>thresh). In SWGO, differentiable surrogate of a simp
 
 Tasks:
 
-- Smu, Se (paper)
-- $I(...)$ and $\mathcal{L}(\hat{E_\tau}, \hat{\theta_\tau}, \hat{y} | x_d, y_d)$
+- $S_\mu, $S_e$ (paper)
+- $I(...)$ and $\mathcal{L}(\hat{E_\tau}, \hat{\theta_\tau}, \hat{y} | x_d, y_d)$ (paper)
 
 
 
