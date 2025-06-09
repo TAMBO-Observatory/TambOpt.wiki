@@ -41,3 +41,6 @@ This must be validated with "Corsika to the end" vs "Corsika to plane, then proj
 
 Could add penalty terms on the steepness of the mountain (using perpendicular vector to the triangles)
 
+
+Likelihood function for $i$th detector element: 
+$\mathcal{L}( charge_i, t_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau}) = \Pi_i Poisson(charge_i, t_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau})$
