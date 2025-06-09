@@ -45,3 +45,13 @@ Could add penalty terms on the steepness of the mountain (using perpendicular ve
 
 Likelihood function for $i$th detector element: 
 $\mathcal{L}( charge_i, t^{first}_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau}) = \Pi_i Poisson(charge_i, t^{first}_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau})$
+
+
+$Flux_\tau$ -> Surrogates $S_e, S_\mu$ --> $Readout(x_i, y_i)$ -> $ch_i, t_i$ -> $\partial^2 L)$ -> $U(\partialU/\partial\theta)$ -> back to Readout
+
+Flux is straigthforward. difficulty 2/10
+Surrogate, diff 7/10
+Readout 3/10
+Likelihood 7/10
+Utility 10/10
+
