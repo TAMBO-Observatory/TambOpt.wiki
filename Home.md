@@ -37,10 +37,11 @@ DAQ output stil uncertain.
 $\Phi_\mu (\Delta R, \Delta t, \theta_{tilt}, E)$, where R is the radius of the ellipse (projection on the tilted plane of the circle of radius $\Delta R$ of the tau.
 $\Phi_e(\Delta R, \Delta t, E)$
 This must be validated with "Corsika to the end" vs "Corsika to plane, then projection"
+Need to convert it to $Charge_i, t^{first}_i$ for each detector with position ${x_i, y_i}$, using the detector knowledge.
 
 
 Could add penalty terms on the steepness of the mountain (using perpendicular vector to the triangles)
 
 
 Likelihood function for $i$th detector element: 
-$\mathcal{L}( charge_i, t_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau}) = \Pi_i Poisson(charge_i, t_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau})$
+$\mathcal{L}( charge_i, t^{first}_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau}) = \Pi_i Poisson(charge_i, t^{first}_i | E_\tau, \theta_\tau, \phi_\tau, X_{0,\tau}, Y_{0,\tau})$
