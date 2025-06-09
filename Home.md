@@ -36,3 +36,4 @@ DAQ output stil uncertain.
 
 $\Phi_\mu (\Delta R, \Delta t, \theta_{tilt}, E)$, where R is the radius of the ellipse (projection on the tilted plane of the circle of radius $\Delta R$ of the tau.
 $\Phi_e(\Delta R, \Delta t, E)$
+This must be validated with "Corsika to the end" vs "Corsika to plane, then projection"
