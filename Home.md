@@ -3,8 +3,8 @@ First sketches: meeting at MODE workshop (09/06/25) - Jeff, Tommaso, Pietro
 
 Tau decays (in the atmosphere):
 
-$\tau -> e\nu$: surrogate S_e -> gives Ne (E>Ethresh, x, eta, t),  Nmu(E>Ethresh, x, eta, t)
-$\tau -> had$: surrogate S_n -> gives Ne (E>Ethresh, x, eta, t),  Nmu(E>Ethresh, x, eta, t)
+$\tau -> e\nu$: surrogate S_e -> gives Ne (E>Ethresh, x, eta, t),  Nmu(E>Ethresh, Delta x, Delta y, Delta t)
+$\tau -> had$: surrogate S_n -> gives Ne (E>Ethresh, x, eta, t),  Nmu(E>Ethresh, Delta x, Delta y, Delta t)
 `
 
 Forward pipeline:
@@ -17,6 +17,9 @@ Surrogate takes Etau, thetatau as input, gives Smu Se as output -> information m
 
 Need a trigger condition (N>thresh). In SWGO, differentiable surrogate of a simple triggering function (approximating a Poisson distribution...)
 
+Surrogate gives the map to a flat surface, and then we have a mapping to the irregular surface.
+
+Retrain model for air density, magnetic field of the Earth, etc.
 
 Tasks:
 
