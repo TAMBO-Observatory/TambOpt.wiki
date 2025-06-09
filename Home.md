@@ -11,3 +11,18 @@ Forward pipeline:
 
 CORSIKA (power law spectrum) -> reweight -> tau decay -> Surrogate (S_e or S_n) -> N_e/mu
 
+
+Surrogate takes Etau, thetatau as input, gives Smu Se as output -> information matrix I(...)
+
+
+Need a trigger condition (N>thresh). In SWGO, differentiable surrogate of a simple triggering function (approximating a Poisson distribution...)
+
+
+Tasks:
+
+- Smu, Se (paper)
+- $I(...)$ and $\mathcal{L}(\hat{E_\tau}, \hat{\theta_\tau}, \hat{y} | x_d, y_d)$
+
+
+
+
