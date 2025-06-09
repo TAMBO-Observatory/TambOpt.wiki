@@ -9,8 +9,7 @@ $\tau -> had$: surrogate S_n -> gives Ne (E>Ethresh, x, eta, t),  Nmu(E>Ethresh,
 
 Forward pipeline:
 
-CORSIKA (power law spectrum) -> reweight -> tau decay -> Surrogate (S_e or S_n) -> N_e/mu
-
+CORSIKA (power law spectrum) -> reweight -> tau decay -> Surrogate (S_e or S_n) -> Output of the surrogate model is the energy of the particle.
 
 Surrogate takes Etau, thetatau as input, gives Smu Se as output -> information matrix I(...)
 
@@ -32,4 +31,4 @@ Tasks:
 
 Threshold in energy: technical proposal has deposited energy as a function of energy: can convert that into number of photons.
 
-
+DAQ output stil uncertain.
