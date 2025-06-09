@@ -30,6 +30,6 @@ Tasks:
 - $S_\mu, $S_e$ (paper)
 - $I(...)$ and $\mathcal{L}(\hat{E_\tau}, \hat{\theta_\tau}, \hat{y} | x_d, y_d)$ (paper)
 
-
+Threshold in energy: technical proposal has deposited energy as a function of energy: can convert that into number of photons.
 
 
